@@ -13,6 +13,21 @@ I build C# .NET applications and charming, human-friendly web interfaces. Curren
 Big fan of ranking my favorite songs ([song_ranker](https://github.com/ch4iky/song_ranker)) and adding tiny decorative stars to everything I design 
 
 ---
+###  GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ch4iky&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=8B7FD4&icon_color=A8D8EA&text_color=4A4A6A&bg_color=FFFFFF&border_color=C9B8F0" height="165" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch4iky&layout=compact&hide_border=true&title_color=8B7FD4&text_color=4A4A6A&bg_color=FFFFFF&border_color=C9B8F0" height="165" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=ch4iky&hide_border=true&title_color=8B7FD4&ring=8B7FD4&fire=A8D8EA&currStreakLabel=8B7FD4&sideLabels=4A4A6A&currStreakNum=4A4A6A&sideNums=4A4A6A&dates=8B7FD4&background=FFFFFF&border=C9B8F0" height="165" />
+
+</div>
 
 ## ⋆｡°✩ favorite tools & languages
 
@@ -38,21 +53,6 @@ My interactive CV website featuring rainbow animated headers, accessible keyboar
 A collaborative JavaScript web application built for Assistant Application and Claims Management.
 
 ---
-###  GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ch4iky&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=8B7FD4&icon_color=A8D8EA&text_color=4A4A6A&bg_color=FFFFFF&border_color=C9B8F0" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch4iky&layout=compact&hide_border=true&title_color=8B7FD4&text_color=4A4A6A&bg_color=FFFFFF&border_color=C9B8F0" height="165" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=ch4iky&hide_border=true&title_color=8B7FD4&ring=8B7FD4&fire=A8D8EA&currStreakLabel=8B7FD4&sideLabels=4A4A6A&currStreakNum=4A4A6A&sideNums=4A4A6A&dates=8B7FD4&background=FFFFFF&border=C9B8F0" height="165" />
-
-</div>
 
 <p align="center"> ⋆｡°✩ thanks for stopping by </p>
 
