@@ -10,7 +10,7 @@ North-West University graduate stepping into software engineering.
 
 I build C# .NET applications and charming, human-friendly web interfaces. Currently crafting small full-stack projects and polishing my toolkit before starting my graduate journey.
 
-Big fan of ranking my favorite songs ([song_ranker](https://github.com/ch4iky)) and adding tiny decorative stars to everything I design ✨
+Big fan of ranking my favorite songs ([song_ranker](https://github.com/ch4iky/song_ranker)) and adding tiny decorative stars to everything I design 
 
 ---
 
@@ -35,7 +35,7 @@ A C# WinForms app using merge sort and custom file parsing so you can "battle" t
 My interactive CV website featuring rainbow animated headers, accessible keyboard navigation, and soft rounded stars.
 
 ### DACMS
-A collaborative JavaScript web application built for Demi Application and Claims Management.
+A collaborative JavaScript web application built for Assistant Application and Claims Management.
 
 ---
 
