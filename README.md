@@ -1,58 +1,48 @@
-Megan Geldenhuys - Professional CV Website
+<img width="1280" height="400" alt="HI there I’m Megan" src="https://github.com/user-attachments/assets/c7db3401-dbac-461a-be62-07a2903208bd" />
+Megan Geldenhuys
 https://ch4iky.github.io/ch4iky/
+markdown
+<div align="center">
 
-A clean, modern, and interactive professional CV/portfolio website built with HTML, CSS, and JavaScript.
- Features
+###  software engineer
 
-- Interactive tab system for Work Experience, Education, Projects, and Skills
-- Rainbow animated header text
-- Responsive design for desktop, tablet, and mobile
-- Accessible with keyboard navigation
-- Decorative animated stars with soft rounded edges
-- Contact section with email, phone, and social links
+[![Portfolio](https://shields.io)](https://github.io)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
 
-## Technologies Used
-
-- HTML5
-- CSS3 (animations, gradients, responsive design)
-- JavaScript (tab switching)
-- Git for version control
-- GitHub Pages for hosting
-
-## Project Structure
-
-ch4iky/
-├── index.html          # Main HTML file
-├── style.css           # All styles and animations
-├── script.js           # Tab functionality
-└── README.md           # Project documentation
-
-## Installation
-
-To run this project locally:
-
-1. Clone the repository:
-   git clone https://github.com/ch4iky/ch4iky.git
-
-2. Navigate to the project folder:
-   cd ch4iky
-
-3. Open index.html in your browser
-
-## Contact
-
-- Email: meggeld07@gmail.com
-- Phone: 0822168344
-- LinkedIn: https://www.linkedin.com/in/megan-geldenhuys-646301362
-- GitHub: https://github.com/ch4iky
-
-## License
-
-This project is open source and available under the MIT License.
+</div>
 
 ---
 
-Made by Megan Geldenhuys
+###  a little about me
+*  **North-West University** graduate stepping into software engineering
+*  Passionate about building **C# .NET** applications and charming, human-friendly web interfaces
+*  Currently crafting small full-stack projects and polishing my toolkit before starting my graduate journey
+*  Big fan of ranking my favorite songs (`song_ranker`) and adding tiny decorative stars to everything I design
+
+---
+
+###  favorite tools & languages
+
+<div align="center">
+
+![C#](https://shields.io)
+![.NET](https://shields.io)
+![TypeScript](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Git](https://shields.io)
+
+</div>
+
+---
+
+###  featured projects
+* **[song_ranker](https://github.com)** — A C# WinForms app using merge sort and custom file parsing so you can "battle" tracks head-to-head to rank your ultimate playlist.
+* **[ch4iky Portfolio](https://github.io)** — My interactive CV website featuring rainbow animated headers, accessible keyboard navigation, and soft rounded stars.
+* **[DACMS](https://github.com)** — A collaborative JavaScript web application built for Demi Application and Claims Management.
+
+---
 
 <!--
 **ch4iky/ch4iky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
