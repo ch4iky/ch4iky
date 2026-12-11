@@ -38,7 +38,7 @@ My interactive CV website featuring rainbow animated headers, accessible keyboar
 A collaborative JavaScript web application built for Assistant Application and Claims Management.
 
 ---
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <div align="center">
 
