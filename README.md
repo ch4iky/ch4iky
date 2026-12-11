@@ -1,4 +1,4 @@
-<img width="1280" height="400" alt="HI there I’m Megan (1)" src="https://github.com/user-attachments/assets/eca3f82c-0f4a-49d7-80b5-747eeb8ad593" />
+<img width="800" height="250" alt="HIthereImMegan1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/688f03ed-6cbb-464c-8af1-551e3e205ecc" />
 
 **Software Engineer** · [Portfolio](https://ch4iky.github.io/ch4iky/) · [LinkedIn](https://www.linkedin.com/in/megan-geldenhuys/)
 
