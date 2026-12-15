@@ -8,7 +8,7 @@
 
 North-West University graduate stepping into software engineering.
 
-I build C# .NET applications and charming, human-friendly web interfaces. Currently crafting small full-stack projects and polishing my toolkit before starting my graduate journey.
+I build C# .NET applications and cool web interfaces. Currently crafting small full-stack projects and polishing my toolkit before starting my graduate journey.
 
 Big fan of ranking my favorite songs ([song_ranker](https://github.com/ch4iky/song_ranker)) and adding tiny decorative stars to everything I design 
 
